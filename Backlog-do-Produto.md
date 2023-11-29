@@ -1,14 +1,12 @@
-# 1. Introdução 
-## 1.1 Finalidade
+# Historia do usuario
 
-Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
-
-## 1.2 Escopo
-
-Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
-
-# 2. Visão dos casos de uso
-![Diagrama sem nome drawio](https://github.com/feliperibeirofrs/controle_chaves/assets/146198003/88ad1702-d4b5-45da-9504-1198f6959096)
-
+| Indentificador | historia | pontuaçao |
+| :---           |:---      |:---       |
+| US01           | EU COMO MONITOR GOSTARIA DE TER O CONTROLE DAS CHAVE DOS LABORATORIO | 10 |
+| US02           | EU COM GUARDA QUERIA INDENTIFICA E TRASFERI A POSSE DAS CHAVES | 10 |
+| US03           | EU COMO GUARDA GOSTARIA QUE QUEM ESTIVER COM A POSE DAS CHAVES, QUE TRAGA DE VOLTA PARA A GUARITA E NAO LEVEM PARA CASA | 10 |
+| US04           | EU MONITOR GOSTARIA QUE FIZESSEM COPIAS DAS CHAVES PARA NAO TER MUITO PREJUIZO | 8 | 
+| US05           | EU COMO SERVIDOR JA VI MUITAS QUEIXAS DE CHAVES PERDIDAS | 10 |
+| US06           | EU COMO PROFESSOR GOSTARIA DE TER ACESSO AS CHAVES DO LABORATORIO | 10 |
 
 
